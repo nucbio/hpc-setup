@@ -1157,6 +1157,28 @@
     "module_conflict": false,
     "enabled": true
   },
+  "picard": {
+    "pkg_version": "3.5.0",
+    "pkg_url": "https://github.com/broadinstitute/picard/releases/download/3.5.0/picard.jar",
+    "inst_type": "unpack",
+    "inst_opt": [],
+    "pkgconf": "",
+    "dependencies": [
+      "java"
+    ],
+    "module_help": "Command-line tools for manipulating high-throughput sequencing data (SAM/BAM/CRAM/VCF)",
+    "module_description": "Picard tools (run: picard <Tool> ..., or java -jar $PICARD ...)",
+    "module_category": "bioinformatics",
+    "module_url": "https://broadinstitute.github.io/picard/",
+    "module_c_lib": false,
+    "module_env": {
+      "PICARD": "share/java/picard.jar"
+    },
+    "module_path": {},
+    "module_path_extra": "bin",
+    "module_conflict": false,
+    "enabled": true
+  },
   "pigz": {
     "pkg_version": "2.8",
     "pkg_url": "https://zlib.net/pigz/pigz-2.8.tar.gz",
@@ -1640,6 +1662,7 @@
       "fastqc",
       "gatk",
       "macs3",
+      "picard",
       "pigz",
       "samtools",
       "STAR",
@@ -1707,6 +1730,7 @@
       "fastqc",
       "gatk",
       "macs3",
+      "picard",
       "pigz",
       "samtools",
       "STAR",
