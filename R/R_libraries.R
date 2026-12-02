@@ -37,7 +37,10 @@ BIOC_PKGS <- c(
   'TxDb.Scerevisiae.UCSC.sacCer3.sgdGene',
   'BSgenome.Scerevisiae.UCSC.sacCer3',
   'rtracklayer',
-  'Rsamtools'
+  'Rsamtools',
+  'nucleR',
+  'ShortRead',
+  'GenomeInfoDb'
 )
 
 cran_install("XML", type = "source")
